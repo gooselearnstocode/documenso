@@ -403,6 +403,7 @@ model Envelope {
 
   internalVersion         Int
   useLegacyFieldInsertion Boolean @default(false)
+  isFavorite              Boolean @default(false)
 
   envelopeItems EnvelopeItem[]
   recipients    Recipient[]
